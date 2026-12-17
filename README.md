@@ -1,6 +1,6 @@
-# TSP Solver - DBA vs ACO
+# TSP Solver - DBA vs ACO vs MMAS
 
-Ứng dụng desktop giải bài toán người du lịch (TSP) bằng Discrete Bat Algorithm (DBA) và Ant Colony Optimization (ACO).
+Ứng dụng desktop giải bài toán người du lịch (TSP) bằng Discrete Bat Algorithm (DBA), Ant Colony Optimization (ACO) và Min-Max Ant System (MMAS).
 
 ## 1. Cài đặt
 
@@ -28,8 +28,9 @@ python main.py
 
 - Chạy riêng DBA.
 - Chạy riêng ACO.
-- Chạy so sánh DBA và ACO trên cùng dataset.
-- Sinh tọa độ thành phố ngẫu nhiên.
+- Chạy riêng MMAS
+- Chạy so sánh 2 hoặc 3 algorithm trên cùng dataset.
+- Sinh tọa độ thành phố ngẫu nhiên hoặc thêm các file tọa độ có sẵn.
 - Nhập TSPLIB `.tsp` có `NODE_COORD_SECTION`, hoặc CSV/TXT gồm tọa độ.
 - Hiển thị bản đồ tuyến đường và đường cong hội tụ.
 - Chạy nhiều lần độc lập và thống kê 6 chỉ số.
@@ -45,7 +46,7 @@ python main.py
 
 ## 5. Cấu trúc
 
-- `algorithms/`: DBA và ACO.
+- `algorithms/`: DBA , ACO và MMAS.
 - `core/`: đối tượng TSP, khoảng cách và fitness.
 - `data/`: sinh và đọc dataset.
 - `evaluation/`: chạy thử nghiệm và thống kê.
